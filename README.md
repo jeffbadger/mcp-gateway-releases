@@ -9,14 +9,16 @@ phone, to AI apps on the phone or on a computer.
   Test the connection before saving, and turn on read-only mode per server.
 - **Catalog:** suggested servers and a search of the official MCP Registry.
 - **One endpoint** for AI apps on the phone, or on a computer over Wi‑Fi, USB or VPN, protected by an access token.
-- **Activity** shows each tool call as it happens.
+- **Activity** shows each tool call as it happens, with its inputs, server and any error, and the requests the gateway
+  refused.
 - **Help** in the app explains setup and each feature.
 
 ## Privacy
 
 No account, ads or analytics; nothing goes to the developer. Header values, sign-in tokens and the access token are
-stored encrypted on the phone, and Activity is kept in memory only, without arguments or results. Each release
-attaches that version's privacy policy.
+stored encrypted on the phone. Activity is kept in memory only: each call's inputs, with those values hidden, and its
+response only while **Keep responses in Activity** is on (off by default). Each release attaches that version's
+privacy policy.
 
 ## Install
 
